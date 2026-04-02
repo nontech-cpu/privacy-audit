@@ -1,0 +1,29 @@
+# LLM & Agent Framework
+langchain
+langchain-community
+langchain-groq
+langgraph
+langsmith
+
+# RAG & Embeddings
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+
+# Web Search & Tools
+duckduckgo-search
+requests
+beautifulsoup4
+
+# PDF Reading
+pypdf
+
+# Frontend
+streamlit
+
+# Environment variables
+python-dotenv
+
+# Data handling
+pandas
+numpy

@@ -1,0 +1,42 @@
+# Secret keys - NEVER upload
+.env
+
+# Virtual environment - too large
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# FAISS index - regenerated locally
+faiss_index/
+
+# HuggingFace model cache
+.cache/
+models/
+
+# VS Code settings
+.vscode/
+
+# Windows system files
+Thumbs.db
+desktop.ini
+
+# Streamlit cache
+.streamlit/
+
+# Pytest cache
+.pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Data folder PDFs (too large)
+data/*.pdf
